@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todo Card</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <article id="todo-card" data-testid="test-todo-card">
+      <header class="todo-card-header">
+        <div class="header-top">
+          <div class="todo-badge">
+            <span
+              data-testid="test-todo-priority"
+              class="todo-badge-item"
+              aria-label="Priority: High"
+            >
+              High</span
+            >
+
+            <span
+              id="status-badge"
+              data-testid="test-todo-status"
+              class="todo-badge-item badge-progress"
+              aria-label="Status: In Progress"
+            >
+              In Progress
+            </span>
+          </div>
+          <div class="todo-card-button">
+            <button
+              data-testid="test-todo-edit-button"
+              aria-label="Edit"
+              onclick="console.log('edit clicked')"
+            >
+              <i data-lucide="square-pen" class="edit-icon"></i>
+            </button>
+            <button
+              data-testid="test-todo-delete-button"
+              aria-label="Delete"
+              onclick="alert('Deleted clicked')"
+            >
+              <i data-lucide="trash-2" class="delete-icon"></i>
+            </button>
+          </div>
+        </div>
+        <div class="title-row">
+          <input
+            id="status-checkbox"
+            type="checkbox"
+            data-testid="test-todo-complete-toggle"
+            aria-label="Mark as done"
+            onchange="updateTodoStatus()"
+          />
+          <h2 id="todo-title" data-testid="test-todo-title">
+            HNG Stage Zero Todo Card
+          </h2>
+        </div>
+      </header>
+
+      <div class="todo-card-content">
+        <p data-testid="test-todo-description">
+          This is a simple todo card application built with HTML, CSS, and
+          JavaScript. It allows users to add, edit, and delete tasks from their
+          todo list.
+        </p>
+
+        <div class="date-time">
+          <time
+            data-testid="test-todo-due-date"
+            datetime="2026-04-16T18:00:00Z"
+            aria-live="polite"
+            ><i data-lucide="calendar" class="calendar-icon"></i>
+            <span>Due April 16, 2026</span>
+          </time>
+
+          <time data-testid="test-todo-time-remaining">
+            <span>Due in 5 days</span>
+          </time>
+        </div>
+      </div>
+
+      <footer class="todo-card-footer">
+        <ul data-testid="test-todo-tags" role="list" aria-label="Tags">
+          <li>work</li>
+          <li>urgent</li>
+        </ul>
+      </footer>
+    </article>
+    <script src="main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
