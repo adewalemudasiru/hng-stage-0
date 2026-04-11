@@ -1,6 +1,7 @@
 :root {
   --todo-text: #1f2937;
   --todo-text-muted: #6b7280;
+  --todo-card-border: #d1d5db;
   --todo-card-radius: 1rem;
   --todo-transition: 150ms ease-in-out;
   --todo-card-padding: 1rem;
@@ -57,7 +58,7 @@ body {
 article[data-testid="test-todo-card"] {
   background: #ffffff;
   color: var(--todo-text);
-  border: 1px solid #d1d5db;
+  border: 1px solid var(--todo-card-border);
   border-radius: var(--todo-card-radius);
   box-shadow: 0 20px 60px rgba(15, 23, 42, 0.08);
   max-width: 31.25rem;
