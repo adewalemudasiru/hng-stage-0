@@ -269,6 +269,7 @@ input[type="checkbox"][data-testid="test-todo-complete-toggle"] {
   border: 1px solid var(--todo-success-border-color);
   border-radius: var(--todo-border-radius);
   padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
   line-height: 1;
 }
 
